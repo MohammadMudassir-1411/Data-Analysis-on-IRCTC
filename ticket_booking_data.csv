@@ -1,0 +1,201 @@
+Booking_ID,Passenger_Name,Date_of_Journey,Train_Name,Train_Number,Source_Station,Destination_Station,Class,Distance_km,Day,Month,Year
+1001,Aditya Reddy,2025-05-21,Guwahati Express,13871,Kolkata,Kolkata,Third AC,1672,Wednesday,May,2025
+1002,Ishaan Patel,2025-10-10,Delhi Duronto,21657,Bangalore,Raipur,Third AC,933,Friday,October,2025
+1003,Vihaan Chopra,2025-08-27,Falaknuma Express,77707,Guwahati,Guwahati,Third AC,960,Wednesday,August,2025
+1004,Ishaan Patel,2025-03-03,Porbandar Express,43965,Kolkata,Guwahati,First AC,2163,Monday,March,2025
+1005,Aarav Patel,2025-10-23,Delhi Duronto,58661,Kolkata,Raipur,Sleeper,701,Thursday,October,2025
+1006,Kabir Sharma,2025-11-05,Guwahati Express,26200,Guwahati,Mumbai,First AC,1259,Wednesday,November,2025
+1007,Aarav Chopra,2025-07-27,Raipur Passenger,19333,Porbandar,Chennai,Second AC,620,Sunday,July,2025
+1008,Vihaan Kumar,2025-10-23,Falaknuma Express,66374,Porbandar,Kolkata,Third AC,2267,Thursday,October,2025
+1009,Aarav Sharma,2025-05-07,Raipur Passenger,75528,Delhi,Mumbai,Sleeper,1036,Wednesday,May,2025
+1010,Arjun Patel,2025-09-22,Raipur Passenger,88266,Porbandar,Delhi,Third AC,1267,Monday,September,2025
+1011,Krishna Gupta,2025-07-28,Mumbai LTT Express,71725,Chennai,Porbandar,First AC,991,Monday,July,2025
+1012,Aditya Kumar,2025-09-16,Mumbai LTT Express,69060,Guwahati,Chennai,Sleeper,1516,Tuesday,September,2025
+1013,Krishna Reddy,2025-11-08,Chennai Mail,24168,Bangalore,Mumbai,Third AC,1397,Saturday,November,2025
+1014,Arjun Desai,2025-06-30,Chennai Mail,35364,Guwahati,Kolkata,Second AC,200,Monday,June,2025
+1015,Aarav Nair,2025-09-17,Delhi Duronto,31329,Mumbai,Guwahati,Third AC,195,Wednesday,September,2025
+1016,Kabir Gupta,2025-10-23,Mumbai LTT Express,97827,Chennai,Chennai,Third AC,710,Thursday,October,2025
+1017,Arjun Mehta,2025-06-29,Falaknuma Express,80642,Raipur,Bangalore,Third AC,2430,Sunday,June,2025
+1018,Vivaan Singh,2025-11-08,Raipur Passenger,21495,Bangalore,Raipur,Second AC,2081,Saturday,November,2025
+1019,Ishaan Reddy,2025-11-17,Falaknuma Express,11487,Porbandar,Mumbai,Second AC,867,Monday,November,2025
+1020,Vivaan Desai,2025-07-25,Chennai Mail,11190,Bangalore,Bangalore,Sleeper,1925,Friday,July,2025
+1021,Vihaan Singh,2025-07-19,Porbandar Express,66098,Delhi,Kolkata,First AC,1337,Saturday,July,2025
+1022,Aarav Reddy,2025-11-23,Delhi Duronto,21629,Delhi,Bangalore,Third AC,1973,Sunday,November,2025
+1023,Ishaan Reddy,2025-01-30,Mumbai LTT Express,18759,Bangalore,Raipur,First AC,2167,Thursday,January,2025
+1024,Arjun Kumar,2025-01-25,Delhi Duronto,66285,Guwahati,Mumbai,Sleeper,2121,Saturday,January,2025
+1025,Ishaan Gupta,2025-02-08,Raipur Passenger,66691,Mumbai,Kolkata,Second AC,803,Saturday,February,2025
+1026,Aarav Mehta,2025-07-27,Porbandar Express,47814,Guwahati,Kolkata,Sleeper,1214,Sunday,July,2025
+1027,Arjun Nair,2025-11-27,Raipur Passenger,32452,Porbandar,Guwahati,Second AC,1191,Thursday,November,2025
+1028,Ishaan Nair,2025-06-02,Delhi Duronto,28607,Mumbai,Porbandar,Third AC,915,Monday,June,2025
+1029,Vivaan Singh,2025-02-02,Chennai Mail,42322,Guwahati,Bangalore,First AC,1259,Sunday,February,2025
+1030,Krishna Chopra,2025-11-06,Porbandar Express,16070,Porbandar,Chennai,Sleeper,2259,Thursday,November,2025
+1031,Aditya Kumar,2025-04-26,Raipur Passenger,27695,Porbandar,Chennai,Second AC,1590,Saturday,April,2025
+1032,Rohan Patel,2025-04-22,Falaknuma Express,54857,Mumbai,Raipur,Second AC,961,Tuesday,April,2025
+1033,Aditya Patel,2025-06-29,Guwahati Express,19549,Raipur,Mumbai,Sleeper,2047,Sunday,June,2025
+1034,Vivaan Gupta,2025-07-21,Guwahati Express,44116,Kolkata,Mumbai,First AC,716,Monday,July,2025
+1035,Sai Chopra,2025-04-24,Porbandar Express,83755,Chennai,Chennai,First AC,2029,Thursday,April,2025
+1036,Aarav Desai,2025-03-14,Guwahati Express,41340,Porbandar,Chennai,Second AC,1179,Friday,March,2025
+1037,Vivaan Mehta,2025-01-01,Porbandar Express,71167,Kolkata,Chennai,Third AC,208,Wednesday,January,2025
+1038,Vihaan Gupta,2025-08-14,Mumbai LTT Express,43248,Bangalore,Guwahati,Third AC,703,Thursday,August,2025
+1039,Sai Chopra,2025-01-31,Chennai Mail,48715,Mumbai,Mumbai,Third AC,1192,Friday,January,2025
+1040,Krishna Chopra,2025-10-04,Porbandar Express,88604,Raipur,Delhi,Third AC,1289,Saturday,October,2025
+1041,Aditya Gupta,2025-01-24,Delhi Duronto,60449,Mumbai,Mumbai,First AC,933,Friday,January,2025
+1042,Vihaan Gupta,2025-01-19,Delhi Duronto,78530,Porbandar,Chennai,Second AC,2349,Sunday,January,2025
+1043,Rohan Mehta,2025-03-02,Falaknuma Express,21219,Guwahati,Delhi,Second AC,69,Sunday,March,2025
+1044,Kabir Nair,2025-04-22,Delhi Duronto,90170,Bangalore,Guwahati,Third AC,1003,Tuesday,April,2025
+1045,Ishaan Gupta,2025-05-04,Chennai Mail,70128,Chennai,Raipur,Second AC,1586,Sunday,May,2025
+1046,Kabir Mehta,2025-01-20,Falaknuma Express,79460,Bangalore,Kolkata,First AC,1981,Monday,January,2025
+1047,Ishaan Mehta,2025-04-27,Delhi Duronto,13373,Bangalore,Mumbai,Sleeper,1644,Sunday,April,2025
+1048,Vivaan Gupta,2025-06-03,Guwahati Express,67367,Mumbai,Mumbai,Sleeper,1708,Tuesday,June,2025
+1049,Arjun Gupta,2025-05-07,Mumbai LTT Express,13035,Mumbai,Chennai,Second AC,1048,Wednesday,May,2025
+1050,Vivaan Sharma,2025-01-07,Delhi Duronto,77588,Raipur,Raipur,Second AC,1548,Tuesday,January,2025
+1051,Sai Desai,2025-11-08,Raipur Passenger,46765,Chennai,Delhi,Second AC,917,Saturday,November,2025
+1052,Ishaan Desai,2025-03-13,Guwahati Express,97338,Delhi,Bangalore,Third AC,1993,Thursday,March,2025
+1053,Kabir Patel,2025-04-04,Mumbai LTT Express,15940,Mumbai,Raipur,Third AC,529,Friday,April,2025
+1054,Aarav Gupta,2025-01-11,Delhi Duronto,17063,Delhi,Bangalore,Second AC,2437,Saturday,January,2025
+1055,Vivaan Gupta,2025-09-06,Porbandar Express,87414,Mumbai,Delhi,Sleeper,308,Saturday,September,2025
+1056,Arjun Nair,2025-03-13,Chennai Mail,31901,Guwahati,Guwahati,First AC,193,Thursday,March,2025
+1057,Ishaan Patel,2025-06-24,Falaknuma Express,28147,Porbandar,Bangalore,Second AC,2400,Tuesday,June,2025
+1058,Arjun Gupta,2025-07-11,Raipur Passenger,79027,Chennai,Porbandar,First AC,2163,Friday,July,2025
+1059,Vihaan Nair,2025-02-12,Raipur Passenger,40873,Raipur,Kolkata,First AC,2134,Wednesday,February,2025
+1060,Ishaan Desai,2025-08-23,Porbandar Express,30711,Raipur,Guwahati,First AC,2310,Saturday,August,2025
+1061,Ishaan Kumar,2025-01-16,Delhi Duronto,12393,Guwahati,Porbandar,First AC,436,Thursday,January,2025
+1062,Arjun Nair,2025-04-29,Raipur Passenger,15473,Porbandar,Raipur,Third AC,366,Tuesday,April,2025
+1063,Aarav Sharma,2025-09-17,Delhi Duronto,47415,Kolkata,Kolkata,Second AC,2445,Wednesday,September,2025
+1064,Kabir Desai,2025-12-07,Falaknuma Express,21469,Mumbai,Mumbai,First AC,812,Sunday,December,2025
+1065,Rohan Kumar,2025-02-19,Mumbai LTT Express,59962,Bangalore,Bangalore,First AC,769,Wednesday,February,2025
+1066,Rohan Mehta,2025-02-03,Falaknuma Express,59722,Chennai,Chennai,Sleeper,774,Monday,February,2025
+1067,Vivaan Mehta,2025-09-11,Delhi Duronto,12608,Guwahati,Mumbai,Second AC,1822,Thursday,September,2025
+1068,Rohan Nair,2025-08-20,Guwahati Express,40449,Delhi,Delhi,First AC,1451,Wednesday,August,2025
+1069,Kabir Patel,2025-10-18,Falaknuma Express,18075,Mumbai,Kolkata,Third AC,1735,Saturday,October,2025
+1070,Krishna Patel,2025-03-05,Mumbai LTT Express,75827,Kolkata,Chennai,Sleeper,1224,Wednesday,March,2025
+1071,Krishna Chopra,2025-09-26,Raipur Passenger,59529,Kolkata,Porbandar,Sleeper,813,Friday,September,2025
+1072,Rohan Nair,2025-12-29,Delhi Duronto,61051,Kolkata,Chennai,Sleeper,283,Monday,December,2025
+1073,Vivaan Gupta,2025-01-27,Raipur Passenger,20272,Guwahati,Delhi,Sleeper,532,Monday,January,2025
+1074,Vivaan Desai,2025-10-25,Falaknuma Express,26726,Mumbai,Mumbai,First AC,1210,Saturday,October,2025
+1075,Krishna Singh,2025-09-11,Raipur Passenger,68173,Porbandar,Mumbai,Third AC,1286,Thursday,September,2025
+1076,Vivaan Reddy,2025-05-24,Chennai Mail,11960,Raipur,Raipur,Sleeper,1602,Saturday,May,2025
+1077,Sai Reddy,2025-08-23,Mumbai LTT Express,26844,Kolkata,Mumbai,Third AC,2099,Saturday,August,2025
+1078,Aditya Chopra,2025-06-30,Chennai Mail,94187,Bangalore,Guwahati,First AC,1878,Monday,June,2025
+1079,Vihaan Reddy,2025-02-15,Porbandar Express,72226,Delhi,Delhi,Second AC,1404,Saturday,February,2025
+1080,Ishaan Nair,2025-10-20,Raipur Passenger,38190,Raipur,Porbandar,Third AC,1270,Monday,October,2025
+1081,Kabir Patel,2025-12-26,Chennai Mail,50976,Delhi,Delhi,First AC,211,Friday,December,2025
+1082,Vihaan Desai,2025-08-20,Porbandar Express,27115,Bangalore,Guwahati,Sleeper,1315,Wednesday,August,2025
+1083,Vihaan Nair,2025-07-21,Mumbai LTT Express,56787,Delhi,Porbandar,Second AC,1558,Monday,July,2025
+1084,Kabir Chopra,2025-05-23,Falaknuma Express,68130,Kolkata,Porbandar,Third AC,145,Friday,May,2025
+1085,Vihaan Gupta,2025-10-17,Mumbai LTT Express,45030,Kolkata,Bangalore,Sleeper,2174,Friday,October,2025
+1086,Sai Mehta,2025-08-02,Guwahati Express,27959,Bangalore,Mumbai,First AC,1971,Saturday,August,2025
+1087,Aarav Desai,2025-08-02,Mumbai LTT Express,74891,Chennai,Mumbai,First AC,1864,Saturday,August,2025
+1088,Krishna Nair,2025-01-09,Mumbai LTT Express,64060,Bangalore,Mumbai,First AC,1049,Thursday,January,2025
+1089,Arjun Kumar,2025-06-03,Delhi Duronto,15271,Bangalore,Guwahati,Sleeper,1204,Tuesday,June,2025
+1090,Sai Sharma,2025-11-29,Guwahati Express,49573,Porbandar,Kolkata,Third AC,1926,Saturday,November,2025
+1091,Rohan Chopra,2025-09-03,Raipur Passenger,13796,Mumbai,Kolkata,First AC,2299,Wednesday,September,2025
+1092,Aditya Singh,2025-09-14,Raipur Passenger,96349,Guwahati,Mumbai,First AC,2228,Sunday,September,2025
+1093,Vivaan Singh,2025-10-06,Guwahati Express,17064,Guwahati,Mumbai,Second AC,128,Monday,October,2025
+1094,Kabir Reddy,2025-10-16,Delhi Duronto,34720,Mumbai,Mumbai,Third AC,506,Thursday,October,2025
+1095,Arjun Gupta,2025-04-05,Raipur Passenger,77706,Chennai,Chennai,First AC,486,Saturday,April,2025
+1096,Aarav Gupta,2025-10-04,Mumbai LTT Express,62338,Porbandar,Chennai,Third AC,1089,Saturday,October,2025
+1097,Krishna Nair,2025-08-03,Raipur Passenger,22286,Guwahati,Raipur,First AC,1269,Sunday,August,2025
+1098,Aditya Singh,2025-07-27,Delhi Duronto,43698,Bangalore,Mumbai,Sleeper,1005,Sunday,July,2025
+1099,Vivaan Nair,2025-03-02,Guwahati Express,48096,Mumbai,Delhi,First AC,1208,Sunday,March,2025
+1100,Sai Chopra,2025-10-10,Raipur Passenger,65863,Bangalore,Mumbai,Second AC,1513,Friday,October,2025
+1101,Vivaan Reddy,2025-08-17,Delhi Duronto,80939,Chennai,Bangalore,First AC,611,Sunday,August,2025
+1102,Rohan Singh,2025-04-12,Delhi Duronto,35281,Mumbai,Chennai,First AC,1557,Saturday,April,2025
+1103,Aarav Chopra,2025-06-29,Mumbai LTT Express,55601,Mumbai,Kolkata,Second AC,1103,Sunday,June,2025
+1104,Vihaan Gupta,2025-05-22,Mumbai LTT Express,70014,Guwahati,Kolkata,First AC,88,Thursday,May,2025
+1105,Vihaan Patel,2025-12-23,Guwahati Express,61071,Delhi,Porbandar,Sleeper,1740,Tuesday,December,2025
+1106,Krishna Mehta,2025-09-20,Porbandar Express,84170,Raipur,Delhi,First AC,930,Saturday,September,2025
+1107,Vihaan Patel,2025-11-28,Guwahati Express,78629,Kolkata,Porbandar,Second AC,395,Friday,November,2025
+1108,Krishna Reddy,2025-06-05,Falaknuma Express,39097,Guwahati,Raipur,First AC,388,Thursday,June,2025
+1109,Ishaan Singh,2025-08-31,Porbandar Express,86163,Bangalore,Mumbai,Second AC,575,Sunday,August,2025
+1110,Kabir Desai,2025-03-26,Raipur Passenger,59251,Guwahati,Mumbai,Third AC,1957,Wednesday,March,2025
+1111,Kabir Kumar,2025-07-10,Falaknuma Express,99830,Porbandar,Bangalore,Second AC,363,Thursday,July,2025
+1112,Krishna Desai,2025-10-12,Guwahati Express,75141,Chennai,Porbandar,Second AC,592,Sunday,October,2025
+1113,Sai Chopra,2025-03-08,Guwahati Express,48440,Bangalore,Guwahati,Sleeper,1720,Saturday,March,2025
+1114,Aditya Kumar,2025-08-01,Mumbai LTT Express,60233,Porbandar,Kolkata,First AC,1328,Friday,August,2025
+1115,Vihaan Gupta,2025-12-27,Falaknuma Express,28494,Bangalore,Guwahati,Sleeper,1658,Saturday,December,2025
+1116,Vivaan Nair,2025-04-04,Raipur Passenger,68694,Bangalore,Chennai,Third AC,685,Friday,April,2025
+1117,Rohan Singh,2025-02-17,Guwahati Express,72942,Chennai,Chennai,First AC,1199,Monday,February,2025
+1118,Krishna Nair,2025-12-25,Guwahati Express,55956,Guwahati,Chennai,Sleeper,1528,Thursday,December,2025
+1119,Krishna Singh,2025-10-24,Raipur Passenger,32427,Kolkata,Porbandar,First AC,2166,Friday,October,2025
+1120,Aarav Sharma,2025-05-03,Guwahati Express,52870,Bangalore,Guwahati,First AC,1799,Saturday,May,2025
+1121,Rohan Patel,2025-05-17,Delhi Duronto,69290,Guwahati,Guwahati,First AC,1939,Saturday,May,2025
+1122,Aarav Kumar,2025-06-25,Falaknuma Express,41156,Porbandar,Guwahati,Sleeper,1281,Wednesday,June,2025
+1123,Sai Kumar,2025-08-03,Guwahati Express,25129,Raipur,Raipur,First AC,255,Sunday,August,2025
+1124,Sai Sharma,2025-07-01,Chennai Mail,18880,Mumbai,Bangalore,Third AC,1502,Tuesday,July,2025
+1125,Krishna Patel,2025-01-23,Raipur Passenger,54347,Delhi,Porbandar,Sleeper,424,Thursday,January,2025
+1126,Aditya Reddy,2025-07-12,Chennai Mail,52522,Kolkata,Guwahati,Second AC,662,Saturday,July,2025
+1127,Krishna Nair,2025-05-29,Guwahati Express,59744,Kolkata,Raipur,Third AC,936,Thursday,May,2025
+1128,Vihaan Mehta,2025-12-31,Porbandar Express,76895,Bangalore,Bangalore,Second AC,1882,Wednesday,December,2025
+1129,Vivaan Desai,2025-06-03,Delhi Duronto,42543,Chennai,Mumbai,Second AC,1331,Tuesday,June,2025
+1130,Arjun Patel,2025-02-02,Falaknuma Express,46360,Kolkata,Porbandar,Third AC,937,Sunday,February,2025
+1131,Ishaan Singh,2025-07-07,Delhi Duronto,62678,Delhi,Bangalore,First AC,620,Monday,July,2025
+1132,Kabir Sharma,2025-03-22,Delhi Duronto,17915,Delhi,Guwahati,Third AC,861,Saturday,March,2025
+1133,Vihaan Patel,2025-03-11,Mumbai LTT Express,19124,Raipur,Chennai,Sleeper,347,Tuesday,March,2025
+1134,Vihaan Nair,2025-01-07,Delhi Duronto,74231,Raipur,Mumbai,First AC,539,Tuesday,January,2025
+1135,Krishna Nair,2025-05-08,Porbandar Express,84482,Chennai,Bangalore,First AC,814,Thursday,May,2025
+1136,Sai Gupta,2025-01-07,Chennai Mail,90748,Bangalore,Raipur,Second AC,2308,Tuesday,January,2025
+1137,Ishaan Gupta,2025-05-01,Falaknuma Express,24846,Porbandar,Guwahati,Third AC,2269,Thursday,May,2025
+1138,Sai Patel,2025-08-17,Mumbai LTT Express,77748,Delhi,Raipur,First AC,1282,Sunday,August,2025
+1139,Sai Chopra,2025-06-10,Chennai Mail,68493,Mumbai,Delhi,Sleeper,1906,Tuesday,June,2025
+1140,Vivaan Gupta,2025-04-24,Guwahati Express,62006,Delhi,Porbandar,Sleeper,53,Thursday,April,2025
+1141,Kabir Patel,2025-05-18,Guwahati Express,74131,Raipur,Chennai,First AC,1836,Sunday,May,2025
+1142,Sai Mehta,2025-07-28,Mumbai LTT Express,42688,Kolkata,Delhi,Sleeper,726,Monday,July,2025
+1143,Vivaan Singh,2025-12-26,Falaknuma Express,59033,Bangalore,Kolkata,Third AC,735,Friday,December,2025
+1144,Aarav Nair,2025-10-11,Mumbai LTT Express,91008,Raipur,Delhi,Sleeper,719,Saturday,October,2025
+1145,Aarav Gupta,2025-06-24,Mumbai LTT Express,18034,Kolkata,Chennai,First AC,2283,Tuesday,June,2025
+1146,Aarav Mehta,2025-10-29,Porbandar Express,51494,Guwahati,Porbandar,Sleeper,1230,Wednesday,October,2025
+1147,Aditya Nair,2025-01-22,Guwahati Express,93187,Guwahati,Bangalore,Second AC,1030,Wednesday,January,2025
+1148,Sai Patel,2025-01-21,Guwahati Express,77398,Delhi,Porbandar,Sleeper,2420,Tuesday,January,2025
+1149,Aarav Sharma,2025-09-11,Chennai Mail,68558,Guwahati,Chennai,Second AC,1891,Thursday,September,2025
+1150,Aditya Mehta,2025-07-03,Porbandar Express,60753,Guwahati,Mumbai,Third AC,1944,Thursday,July,2025
+1151,Sai Chopra,2025-10-15,Guwahati Express,28725,Porbandar,Mumbai,Third AC,2081,Wednesday,October,2025
+1152,Vivaan Singh,2025-06-09,Porbandar Express,22947,Raipur,Kolkata,Third AC,982,Monday,June,2025
+1153,Vihaan Mehta,2025-06-13,Falaknuma Express,28334,Raipur,Kolkata,Third AC,1542,Friday,June,2025
+1154,Arjun Nair,2025-11-22,Porbandar Express,79277,Guwahati,Chennai,Second AC,1151,Saturday,November,2025
+1155,Vivaan Mehta,2025-11-06,Guwahati Express,49087,Chennai,Guwahati,Second AC,1073,Thursday,November,2025
+1156,Aarav Gupta,2025-10-04,Delhi Duronto,38376,Kolkata,Delhi,Second AC,1740,Saturday,October,2025
+1157,Vivaan Gupta,2025-02-04,Mumbai LTT Express,38681,Raipur,Delhi,Sleeper,514,Tuesday,February,2025
+1158,Aarav Desai,2025-07-25,Falaknuma Express,92619,Porbandar,Delhi,First AC,1492,Friday,July,2025
+1159,Sai Patel,2025-01-23,Delhi Duronto,81760,Porbandar,Raipur,First AC,2284,Thursday,January,2025
+1160,Arjun Gupta,2025-09-11,Falaknuma Express,71320,Kolkata,Delhi,First AC,787,Thursday,September,2025
+1161,Aditya Reddy,2025-06-19,Guwahati Express,30330,Chennai,Bangalore,Sleeper,1960,Thursday,June,2025
+1162,Aarav Reddy,2025-09-11,Raipur Passenger,11951,Mumbai,Kolkata,Second AC,2115,Thursday,September,2025
+1163,Aarav Reddy,2025-01-24,Delhi Duronto,11111,Delhi,Delhi,Sleeper,1424,Friday,January,2025
+1164,Krishna Chopra,2025-12-16,Porbandar Express,10109,Chennai,Mumbai,Third AC,832,Tuesday,December,2025
+1165,Aarav Gupta,2025-11-26,Delhi Duronto,58395,Chennai,Mumbai,Sleeper,352,Wednesday,November,2025
+1166,Kabir Nair,2025-11-21,Mumbai LTT Express,54276,Porbandar,Chennai,Sleeper,1227,Friday,November,2025
+1167,Aarav Singh,2025-05-05,Guwahati Express,24698,Bangalore,Chennai,Sleeper,1370,Monday,May,2025
+1168,Arjun Mehta,2025-09-08,Falaknuma Express,76478,Kolkata,Guwahati,Third AC,1950,Monday,September,2025
+1169,Aarav Nair,2025-06-07,Falaknuma Express,60669,Guwahati,Porbandar,First AC,171,Saturday,June,2025
+1170,Rohan Desai,2025-07-18,Falaknuma Express,17736,Delhi,Porbandar,First AC,702,Friday,July,2025
+1171,Vivaan Sharma,2025-07-19,Falaknuma Express,58419,Raipur,Kolkata,Third AC,2243,Saturday,July,2025
+1172,Vivaan Nair,2025-11-04,Raipur Passenger,22483,Raipur,Mumbai,First AC,2301,Tuesday,November,2025
+1173,Sai Gupta,2025-08-06,Falaknuma Express,17174,Chennai,Delhi,First AC,598,Wednesday,August,2025
+1174,Aarav Kumar,2025-12-04,Porbandar Express,36258,Delhi,Porbandar,Second AC,94,Thursday,December,2025
+1175,Rohan Kumar,2025-12-22,Mumbai LTT Express,90366,Porbandar,Guwahati,First AC,2492,Monday,December,2025
+1176,Kabir Gupta,2025-02-10,Porbandar Express,25899,Raipur,Bangalore,Sleeper,1214,Monday,February,2025
+1177,Sai Patel,2025-07-01,Delhi Duronto,75428,Kolkata,Raipur,Sleeper,616,Tuesday,July,2025
+1178,Rohan Sharma,2025-11-12,Mumbai LTT Express,84244,Kolkata,Chennai,Second AC,1641,Wednesday,November,2025
+1179,Kabir Patel,2025-11-29,Porbandar Express,58236,Delhi,Raipur,Sleeper,836,Saturday,November,2025
+1180,Sai Desai,2025-12-17,Guwahati Express,28608,Raipur,Porbandar,Second AC,1919,Wednesday,December,2025
+1181,Rohan Kumar,2025-05-07,Falaknuma Express,30947,Mumbai,Guwahati,Sleeper,2360,Wednesday,May,2025
+1182,Ishaan Desai,2025-08-02,Raipur Passenger,45704,Mumbai,Bangalore,First AC,2252,Saturday,August,2025
+1183,Krishna Chopra,2025-07-11,Guwahati Express,42043,Raipur,Raipur,Sleeper,208,Friday,July,2025
+1184,Aditya Sharma,2025-02-08,Raipur Passenger,53381,Raipur,Chennai,Sleeper,538,Saturday,February,2025
+1185,Aarav Chopra,2025-08-27,Mumbai LTT Express,80116,Raipur,Guwahati,Second AC,1793,Wednesday,August,2025
+1186,Kabir Singh,2025-05-02,Mumbai LTT Express,67644,Raipur,Bangalore,Second AC,2353,Friday,May,2025
+1187,Vihaan Singh,2025-08-27,Chennai Mail,30018,Porbandar,Bangalore,Second AC,1183,Wednesday,August,2025
+1188,Sai Reddy,2025-09-14,Falaknuma Express,49409,Bangalore,Raipur,Third AC,1747,Sunday,September,2025
+1189,Aditya Nair,2025-08-22,Falaknuma Express,57108,Delhi,Raipur,First AC,2231,Friday,August,2025
+1190,Vihaan Patel,2025-01-20,Mumbai LTT Express,76241,Kolkata,Chennai,Third AC,564,Monday,January,2025
+1191,Vihaan Chopra,2025-04-21,Chennai Mail,86588,Bangalore,Chennai,Sleeper,1555,Monday,April,2025
+1192,Vihaan Mehta,2025-06-02,Raipur Passenger,61770,Chennai,Kolkata,Sleeper,572,Monday,June,2025
+1193,Aditya Gupta,2025-05-14,Raipur Passenger,42456,Kolkata,Delhi,Second AC,1862,Wednesday,May,2025
+1194,Vivaan Chopra,2025-04-26,Falaknuma Express,28305,Bangalore,Raipur,Second AC,280,Saturday,April,2025
+1195,Rohan Sharma,2025-04-04,Falaknuma Express,77362,Delhi,Delhi,Sleeper,1517,Friday,April,2025
+1196,Aditya Gupta,2025-04-30,Guwahati Express,82344,Raipur,Raipur,Third AC,1435,Wednesday,April,2025
+1197,Krishna Chopra,2025-08-20,Porbandar Express,96799,Chennai,Bangalore,Second AC,1135,Wednesday,August,2025
+1198,Aditya Nair,2025-09-16,Chennai Mail,16443,Delhi,Porbandar,Second AC,2121,Tuesday,September,2025
+1199,Kabir Nair,2025-06-13,Delhi Duronto,13693,Raipur,Kolkata,Sleeper,736,Friday,June,2025
+1200,Vivaan Kumar,2025-11-22,Mumbai LTT Express,82250,Delhi,Porbandar,First AC,1640,Saturday,November,2025
